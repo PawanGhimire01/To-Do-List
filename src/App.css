@@ -1,0 +1,163 @@
+/* General styles */
+body {
+  background-color: #f5f5f5;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.App {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Add task section */
+.addtask {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.addtask input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.addtask input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.addtask button {
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.addtask button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.addtask button:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+/* Task list */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.no-tasks {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
+
+/* Task item */
+.task-item {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  background: #fafafa;
+}
+
+.task-display,
+.edit-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Task name */
+.task-name {
+  font-size: 16px;
+  color: #333;
+  word-break: break-word;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.buttons button {
+  padding: 5px 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.buttons button.edit {
+  background: #ffc107;
+  color: white;
+}
+
+.buttons button.edit:hover {
+  background: #e0a800;
+}
+
+.buttons button.delete {
+  background: #dc3545;
+  color: white;
+}
+
+.buttons button.delete:hover {
+  background: #c82333;
+}
+
+.buttons button.save {
+  background: #28a745;
+  color: white;
+}
+
+.buttons button.save:hover {
+  background: #218838;
+}
+
+.buttons button.cancel {
+  background: #6c757d;
+  color: white;
+}
+
+.buttons button.cancel:hover {
+  background: #5a6268;
+}
+
+/* Edit input */
+.edit-section input {
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.edit-section input:focus {
+  outline: none;
+  border-color: #007bff;
+}
